@@ -14,7 +14,13 @@
 
 # 
 
-# This app explores how satellite-based pattern detection (like Earth Index) can be translated into real-world system decisions.
+# This app explores how satellite-based pattern detection can be translated into real-world system decisions.
+
+# 
+
+# Inspired by tools like Earth Index:
+
+# https://lnkd.in/gwHQiD8d
 
 # 
 
