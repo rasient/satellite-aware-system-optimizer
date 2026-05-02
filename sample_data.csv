@@ -1,0 +1,5 @@
+region,use_case,signal_confidence,environmental_impact,economic_feasibility,coordination_complexity,implementation_speed
+Velencei-tó Hungary,Water retention / drought risk,70,75,55,60,50
+Amazon Basin,Water retention / drought risk,85,95,45,80,35
+Northern Hungary,Energy infrastructure planning,65,70,60,65,45
+Budapest logistics belt,Transport / logistics corridors,75,65,70,75,55
